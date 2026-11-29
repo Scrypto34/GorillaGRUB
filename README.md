@@ -2,7 +2,7 @@ GorillaGRUB  -  a GRUB2 theme
 Made by Scrypto
 
 CONTENTS
-  theme.txt          the layoud
+  theme.txt          the layout
   background.png     green CRT background (1920x1080)
   minecraft-16.pf2   Minecraft font, converted for GRUB
   minecraft-24.pf2
